@@ -96,7 +96,14 @@ Si no existe la tarea `build` explícita, revisa `gulpfile.js` para conocer las 
 
 ## Autor 👤
 
-JEB$DEV — Javier Berchtold
+📞 Contacto
+Para más información sobre el proyecto o servicios de desarrollo web:
+
+Proyecto: Meeti
+Desarrollador: JEB$DEV de Javier Berchtold
+Repositorios: https://github.com/JEB76-22?tab=repositories
+Correo: j.e.b.inter@gmail.com
+Tecnologías: HTML5, CSS3, SASS, JavaScript, Gulp
 
 ## Licencia 📄
 
