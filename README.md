@@ -4,7 +4,7 @@ Proyecto estático para una landing/eventos llamada **Meeti** — una plantilla 
 
 ## Descripción de la aplicación 📝
 
-**Visita el sitio web:** 🌐 [Metti](https://jeb76-22.github.io/meeti/)
+**Visita el sitio web:** 🌐 [Meeti](https://jeb76-22.github.io/meeti/)
 
 
 ## 📸 Capturas de Pantalla
